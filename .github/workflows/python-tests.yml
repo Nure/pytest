@@ -1,4 +1,4 @@
-name: Python CI and tests
+name: Python CI and tests the project
 
 on:
   push:
